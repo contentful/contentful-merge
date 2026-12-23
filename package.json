@@ -38,7 +38,7 @@
     "listr2": "^12.0.0",
     "lodash": "^4.17.21",
     "p-limit": "^7.3.0",
-    "semantic-release": "^25.0.2",
+    "semantic-release": "^26.0.0",
     "wrap-ansi": "11.0.0"
   },
   "devDependencies": {
@@ -46,7 +46,7 @@
     "@commitlint/config-conventional": "^21.0.0",
     "@eslint/js": "^10.0.1",
     "@oclif/test": "^3.1.14",
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@types/chai": "^5",
     "@types/mocha": "^10.0.1",
     "@types/node": "^25.2.3",
